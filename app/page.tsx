@@ -81,7 +81,7 @@ export default function Home() {
           width={625}
           height={625}
           priority
-          className="h-12 w-auto"
+          className="h-24 w-auto"
         />
         <div className="flex items-center gap-2">
           <a
