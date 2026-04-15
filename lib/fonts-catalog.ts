@@ -1,0 +1,246 @@
+export type FontCategory = 'serif' | 'sans-serif' | 'display' | 'handwriting' | 'monospace';
+
+export type FontMood =
+  | 'modern' | 'classic' | 'futuristic' | 'medieval' | 'editorial'
+  | 'playful' | 'elegant' | 'industrial' | 'bold' | 'minimal'
+  | 'warm' | 'cold' | 'organic' | 'geometric' | 'retro' | 'tech'
+  | 'luxury' | 'rustic' | 'handwritten' | 'feminine' | 'masculine'
+  | 'corporate' | 'startup' | 'newsprint' | 'gothic' | 'art-deco'
+  | 'sci-fi' | 'magical' | 'rebellious' | 'friendly' | 'serious'
+  | 'quirky' | 'refined' | 'brutalist' | 'soft' | 'sharp';
+
+export type FontEntry = {
+  family: string;
+  category: FontCategory;
+  moods: FontMood[];
+  weights: number[];
+  pairsAs: ('heading' | 'body')[];
+};
+
+export const FONT_CATALOG: FontEntry[] = [
+  { family: 'Playfair Display', category: 'serif', moods: ['editorial', 'elegant', 'classic', 'luxury', 'feminine'], weights: [400, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Merriweather', category: 'serif', moods: ['editorial', 'newsprint', 'classic', 'serious', 'refined'], weights: [300, 400, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Lora', category: 'serif', moods: ['editorial', 'classic', 'warm', 'organic', 'refined'], weights: [400, 500, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'PT Serif', category: 'serif', moods: ['editorial', 'classic', 'newsprint', 'serious'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Source Serif Pro', category: 'serif', moods: ['editorial', 'modern', 'refined', 'corporate'], weights: [400, 600, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Crimson Text', category: 'serif', moods: ['classic', 'editorial', 'refined', 'elegant'], weights: [400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Cormorant Garamond', category: 'serif', moods: ['elegant', 'luxury', 'classic', 'refined', 'feminine'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'EB Garamond', category: 'serif', moods: ['classic', 'editorial', 'refined', 'serious'], weights: [400, 500, 700, 800], pairsAs: ['heading', 'body'] },
+  { family: 'Libre Baskerville', category: 'serif', moods: ['classic', 'editorial', 'newsprint', 'refined'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Spectral', category: 'serif', moods: ['editorial', 'modern', 'refined', 'serious'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Bitter', category: 'serif', moods: ['editorial', 'modern', 'warm', 'friendly'], weights: [400, 500, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Arvo', category: 'serif', moods: ['bold', 'industrial', 'retro', 'sharp'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Roboto Slab', category: 'serif', moods: ['modern', 'corporate', 'tech', 'serious'], weights: [300, 400, 500, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Zilla Slab', category: 'serif', moods: ['modern', 'editorial', 'bold', 'tech'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Alegreya', category: 'serif', moods: ['editorial', 'classic', 'organic', 'warm', 'rustic'], weights: [400, 500, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Vollkorn', category: 'serif', moods: ['editorial', 'classic', 'warm', 'organic', 'refined'], weights: [400, 600, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'IM Fell English', category: 'serif', moods: ['medieval', 'classic', 'rustic', 'editorial', 'magical'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Cardo', category: 'serif', moods: ['classic', 'editorial', 'medieval', 'refined'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Cinzel', category: 'serif', moods: ['medieval', 'luxury', 'elegant', 'classic', 'magical'], weights: [400, 600, 700, 900], pairsAs: ['heading'] },
+  { family: 'Marcellus', category: 'serif', moods: ['classic', 'elegant', 'luxury', 'refined'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Tenor Sans', category: 'serif', moods: ['elegant', 'minimal', 'refined', 'feminine'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Italiana', category: 'serif', moods: ['elegant', 'luxury', 'feminine', 'refined'], weights: [400], pairsAs: ['heading'] },
+  { family: 'DM Serif Display', category: 'serif', moods: ['elegant', 'editorial', 'luxury', 'modern'], weights: [400], pairsAs: ['heading'] },
+  { family: 'DM Serif Text', category: 'serif', moods: ['editorial', 'modern', 'refined'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Fraunces', category: 'serif', moods: ['modern', 'editorial', 'quirky', 'warm', 'retro'], weights: [300, 400, 600, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Newsreader', category: 'serif', moods: ['editorial', 'newsprint', 'modern', 'refined'], weights: [400, 500, 600, 800], pairsAs: ['heading', 'body'] },
+  { family: 'Source Serif 4', category: 'serif', moods: ['editorial', 'modern', 'corporate', 'refined'], weights: [400, 600, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Rozha One', category: 'serif', moods: ['bold', 'editorial', 'elegant', 'feminine'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Young Serif', category: 'serif', moods: ['bold', 'editorial', 'modern'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Abril Fatface', category: 'display', moods: ['editorial', 'elegant', 'bold', 'feminine', 'retro'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Yeseva One', category: 'display', moods: ['elegant', 'feminine', 'editorial', 'retro'], weights: [400], pairsAs: ['heading'] },
+
+  { family: 'Inter', category: 'sans-serif', moods: ['modern', 'minimal', 'corporate', 'tech', 'startup'], weights: [400, 500, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Roboto', category: 'sans-serif', moods: ['modern', 'corporate', 'tech', 'friendly'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Open Sans', category: 'sans-serif', moods: ['modern', 'friendly', 'corporate', 'minimal'], weights: [400, 500, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Lato', category: 'sans-serif', moods: ['modern', 'friendly', 'corporate', 'warm'], weights: [300, 400, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Montserrat', category: 'sans-serif', moods: ['modern', 'geometric', 'bold', 'startup'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Poppins', category: 'sans-serif', moods: ['modern', 'geometric', 'friendly', 'startup', 'playful'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Nunito', category: 'sans-serif', moods: ['friendly', 'soft', 'warm', 'playful', 'organic'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Work Sans', category: 'sans-serif', moods: ['modern', 'minimal', 'corporate', 'startup'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Source Sans 3', category: 'sans-serif', moods: ['modern', 'corporate', 'minimal', 'serious'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'PT Sans', category: 'sans-serif', moods: ['modern', 'corporate', 'serious', 'friendly'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Noto Sans', category: 'sans-serif', moods: ['modern', 'corporate', 'minimal'], weights: [400, 500, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Rubik', category: 'sans-serif', moods: ['modern', 'friendly', 'soft', 'playful'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Karla', category: 'sans-serif', moods: ['modern', 'minimal', 'friendly', 'startup'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Manrope', category: 'sans-serif', moods: ['modern', 'minimal', 'tech', 'startup'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'DM Sans', category: 'sans-serif', moods: ['modern', 'minimal', 'startup', 'geometric'], weights: [400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Plus Jakarta Sans', category: 'sans-serif', moods: ['modern', 'startup', 'geometric', 'minimal'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Public Sans', category: 'sans-serif', moods: ['modern', 'corporate', 'serious', 'minimal'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'IBM Plex Sans', category: 'sans-serif', moods: ['modern', 'tech', 'corporate', 'minimal'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'IBM Plex Serif', category: 'serif', moods: ['editorial', 'tech', 'corporate', 'refined'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Space Grotesk', category: 'sans-serif', moods: ['modern', 'tech', 'futuristic', 'startup', 'geometric'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Archivo', category: 'sans-serif', moods: ['modern', 'industrial', 'bold', 'tech'], weights: [400, 500, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Archivo Narrow', category: 'sans-serif', moods: ['modern', 'industrial', 'editorial', 'sharp'], weights: [400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Archivo Black', category: 'sans-serif', moods: ['bold', 'industrial', 'sharp', 'brutalist'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Oswald', category: 'sans-serif', moods: ['bold', 'industrial', 'sharp', 'editorial', 'masculine'], weights: [300, 400, 500, 700], pairsAs: ['heading'] },
+  { family: 'Bebas Neue', category: 'sans-serif', moods: ['bold', 'industrial', 'sharp', 'editorial'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Anton', category: 'sans-serif', moods: ['bold', 'industrial', 'sharp', 'masculine', 'brutalist'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Barlow', category: 'sans-serif', moods: ['modern', 'industrial', 'tech', 'corporate'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Barlow Condensed', category: 'sans-serif', moods: ['industrial', 'bold', 'editorial', 'sharp'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Fira Sans', category: 'sans-serif', moods: ['modern', 'tech', 'friendly', 'corporate'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Fira Sans Condensed', category: 'sans-serif', moods: ['modern', 'tech', 'editorial'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Titillium Web', category: 'sans-serif', moods: ['modern', 'tech', 'futuristic', 'corporate'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Exo 2', category: 'sans-serif', moods: ['futuristic', 'tech', 'sci-fi', 'modern'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Exo', category: 'sans-serif', moods: ['futuristic', 'tech', 'sci-fi', 'modern', 'cold'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Rajdhani', category: 'sans-serif', moods: ['futuristic', 'tech', 'sci-fi', 'sharp'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Chakra Petch', category: 'sans-serif', moods: ['futuristic', 'tech', 'sci-fi', 'sharp', 'rebellious'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Saira', category: 'sans-serif', moods: ['modern', 'tech', 'futuristic', 'industrial'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Oxanium', category: 'sans-serif', moods: ['futuristic', 'tech', 'sci-fi', 'sharp'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Russo One', category: 'sans-serif', moods: ['bold', 'industrial', 'futuristic', 'sharp', 'masculine'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Teko', category: 'sans-serif', moods: ['sharp', 'industrial', 'bold', 'tech'], weights: [300, 400, 500, 700], pairsAs: ['heading'] },
+  { family: 'Heebo', category: 'sans-serif', moods: ['modern', 'minimal', 'corporate', 'cold'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Questrial', category: 'sans-serif', moods: ['modern', 'minimal', 'geometric'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Josefin Sans', category: 'sans-serif', moods: ['geometric', 'retro', 'elegant', 'feminine', 'art-deco'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Quicksand', category: 'sans-serif', moods: ['friendly', 'soft', 'playful', 'warm'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Comfortaa', category: 'sans-serif', moods: ['friendly', 'soft', 'organic', 'warm', 'geometric'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Varela Round', category: 'sans-serif', moods: ['friendly', 'soft', 'playful', 'warm'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Raleway', category: 'sans-serif', moods: ['modern', 'elegant', 'minimal', 'refined'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Urbanist', category: 'sans-serif', moods: ['modern', 'minimal', 'startup', 'geometric'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Outfit', category: 'sans-serif', moods: ['modern', 'minimal', 'startup', 'geometric'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Sora', category: 'sans-serif', moods: ['modern', 'tech', 'startup', 'minimal'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Red Hat Display', category: 'sans-serif', moods: ['modern', 'corporate', 'tech', 'friendly'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+
+  { family: 'Cinzel Decorative', category: 'display', moods: ['medieval', 'luxury', 'elegant', 'magical'], weights: [400, 700, 900], pairsAs: ['heading'] },
+  { family: 'MedievalSharp', category: 'display', moods: ['medieval', 'magical', 'rustic', 'gothic'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Pirata One', category: 'display', moods: ['medieval', 'gothic', 'magical', 'rebellious'], weights: [400], pairsAs: ['heading'] },
+  { family: 'UnifrakturMaguntia', category: 'display', moods: ['medieval', 'gothic', 'magical', 'classic'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Metamorphous', category: 'display', moods: ['medieval', 'magical', 'gothic', 'elegant'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Macondo', category: 'display', moods: ['medieval', 'magical', 'quirky', 'rustic'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Uncial Antiqua', category: 'display', moods: ['medieval', 'magical', 'classic', 'gothic'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Almendra', category: 'display', moods: ['medieval', 'classic', 'rustic', 'elegant'], weights: [400, 700], pairsAs: ['heading'] },
+  { family: 'Germania One', category: 'display', moods: ['medieval', 'gothic', 'industrial', 'retro'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Grenze Gotisch', category: 'display', moods: ['medieval', 'gothic', 'magical'], weights: [300, 400, 700, 900], pairsAs: ['heading'] },
+  { family: 'Henny Penny', category: 'display', moods: ['medieval', 'playful', 'magical', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'New Rocker', category: 'display', moods: ['medieval', 'gothic', 'rebellious', 'magical'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Nosifer', category: 'display', moods: ['gothic', 'rebellious', 'magical', 'brutalist'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Eater', category: 'display', moods: ['gothic', 'rebellious', 'quirky', 'brutalist'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Creepster', category: 'display', moods: ['gothic', 'quirky', 'playful', 'rebellious'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Frijole', category: 'display', moods: ['playful', 'retro', 'quirky', 'warm'], weights: [400], pairsAs: ['heading'] },
+
+  { family: 'Orbitron', category: 'display', moods: ['futuristic', 'sci-fi', 'tech', 'geometric'], weights: [400, 500, 700, 900], pairsAs: ['heading'] },
+  { family: 'Audiowide', category: 'display', moods: ['futuristic', 'sci-fi', 'tech', 'retro'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Michroma', category: 'display', moods: ['futuristic', 'sci-fi', 'tech', 'sharp', 'cold'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Major Mono Display', category: 'monospace', moods: ['futuristic', 'tech', 'minimal', 'sharp'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Syncopate', category: 'sans-serif', moods: ['futuristic', 'sci-fi', 'tech', 'sharp'], weights: [400, 700], pairsAs: ['heading'] },
+  { family: 'Iceland', category: 'display', moods: ['futuristic', 'sci-fi', 'sharp', 'cold', 'minimal'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Jura', category: 'sans-serif', moods: ['futuristic', 'tech', 'sci-fi', 'cold'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Wallpoet', category: 'display', moods: ['futuristic', 'sci-fi', 'retro', 'tech'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Bungee', category: 'display', moods: ['bold', 'playful', 'retro', 'industrial'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Monoton', category: 'display', moods: ['retro', 'art-deco', 'futuristic', 'bold'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Faster One', category: 'display', moods: ['futuristic', 'sci-fi', 'bold', 'sharp'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Black Ops One', category: 'display', moods: ['industrial', 'bold', 'sci-fi', 'masculine'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Press Start 2P', category: 'display', moods: ['retro', 'tech', 'playful', 'sci-fi'], weights: [400], pairsAs: ['heading'] },
+  { family: 'VT323', category: 'monospace', moods: ['retro', 'tech', 'futuristic', 'quirky'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Share Tech Mono', category: 'monospace', moods: ['tech', 'futuristic', 'sci-fi', 'retro'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Nova Mono', category: 'monospace', moods: ['tech', 'futuristic', 'sci-fi'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Turret Road', category: 'display', moods: ['futuristic', 'sci-fi', 'tech', 'bold'], weights: [400, 500, 700, 800], pairsAs: ['heading'] },
+  { family: 'Saira Stencil One', category: 'display', moods: ['industrial', 'sci-fi', 'bold', 'brutalist'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Stalinist One', category: 'display', moods: ['brutalist', 'industrial', 'bold', 'retro'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Bowlby One', category: 'display', moods: ['bold', 'industrial', 'retro', 'brutalist'], weights: [400], pairsAs: ['heading'] },
+
+  { family: 'Poiret One', category: 'display', moods: ['art-deco', 'elegant', 'minimal', 'feminine', 'retro'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Limelight', category: 'display', moods: ['art-deco', 'retro', 'elegant', 'luxury'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Lobster', category: 'display', moods: ['retro', 'playful', 'warm', 'quirky', 'handwritten'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Pacifico', category: 'handwriting', moods: ['playful', 'warm', 'retro', 'handwritten', 'friendly'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Lobster Two', category: 'display', moods: ['retro', 'playful', 'warm', 'handwritten'], weights: [400, 700], pairsAs: ['heading'] },
+  { family: 'Righteous', category: 'display', moods: ['retro', 'bold', 'playful', 'industrial'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Alfa Slab One', category: 'display', moods: ['bold', 'retro', 'industrial', 'warm'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Chewy', category: 'display', moods: ['playful', 'friendly', 'soft', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Fredoka', category: 'sans-serif', moods: ['playful', 'friendly', 'soft', 'warm'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Fredoka One', category: 'display', moods: ['playful', 'friendly', 'soft', 'bold'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Bangers', category: 'display', moods: ['playful', 'bold', 'rebellious', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Luckiest Guy', category: 'display', moods: ['playful', 'bold', 'friendly', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Bungee Shade', category: 'display', moods: ['playful', 'retro', 'bold', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Staatliches', category: 'display', moods: ['bold', 'industrial', 'editorial', 'sharp'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Ultra', category: 'serif', moods: ['bold', 'editorial', 'industrial', 'retro'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Big Shoulders Display', category: 'sans-serif', moods: ['industrial', 'bold', 'sharp', 'editorial'], weights: [300, 400, 700, 900], pairsAs: ['heading'] },
+  { family: 'Big Shoulders Stencil Display', category: 'display', moods: ['industrial', 'brutalist', 'bold', 'sharp'], weights: [400, 700, 900], pairsAs: ['heading'] },
+  { family: 'Special Elite', category: 'display', moods: ['retro', 'rustic', 'handwritten', 'quirky'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Playfair Display SC', category: 'serif', moods: ['elegant', 'luxury', 'classic', 'editorial'], weights: [400, 700, 900], pairsAs: ['heading'] },
+
+  { family: 'Dancing Script', category: 'handwriting', moods: ['handwritten', 'elegant', 'feminine', 'warm', 'playful'], weights: [400, 500, 600, 700], pairsAs: ['heading'] },
+  { family: 'Great Vibes', category: 'handwriting', moods: ['handwritten', 'elegant', 'feminine', 'luxury'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Sacramento', category: 'handwriting', moods: ['handwritten', 'elegant', 'feminine', 'warm'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Allura', category: 'handwriting', moods: ['handwritten', 'elegant', 'feminine', 'luxury'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Parisienne', category: 'handwriting', moods: ['handwritten', 'elegant', 'feminine', 'luxury'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Tangerine', category: 'handwriting', moods: ['handwritten', 'elegant', 'feminine', 'luxury'], weights: [400, 700], pairsAs: ['heading'] },
+  { family: 'Satisfy', category: 'handwriting', moods: ['handwritten', 'playful', 'warm', 'friendly'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Kaushan Script', category: 'handwriting', moods: ['handwritten', 'bold', 'playful', 'warm'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Caveat', category: 'handwriting', moods: ['handwritten', 'playful', 'friendly', 'warm'], weights: [400, 500, 600, 700], pairsAs: ['heading'] },
+  { family: 'Shadows Into Light', category: 'handwriting', moods: ['handwritten', 'playful', 'friendly', 'feminine'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Amatic SC', category: 'handwriting', moods: ['handwritten', 'playful', 'quirky', 'rustic'], weights: [400, 700], pairsAs: ['heading'] },
+  { family: 'Permanent Marker', category: 'handwriting', moods: ['handwritten', 'bold', 'rebellious', 'playful'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Indie Flower', category: 'handwriting', moods: ['handwritten', 'playful', 'friendly', 'warm'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Architects Daughter', category: 'handwriting', moods: ['handwritten', 'playful', 'friendly', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Gloria Hallelujah', category: 'handwriting', moods: ['handwritten', 'playful', 'friendly'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Patrick Hand', category: 'handwriting', moods: ['handwritten', 'friendly', 'playful', 'warm'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Kalam', category: 'handwriting', moods: ['handwritten', 'friendly', 'playful', 'warm'], weights: [300, 400, 700], pairsAs: ['heading', 'body'] },
+
+  { family: 'JetBrains Mono', category: 'monospace', moods: ['tech', 'modern', 'minimal', 'sharp'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Fira Code', category: 'monospace', moods: ['tech', 'modern', 'sharp'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Source Code Pro', category: 'monospace', moods: ['tech', 'modern', 'corporate'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'IBM Plex Mono', category: 'monospace', moods: ['tech', 'modern', 'corporate', 'retro'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Space Mono', category: 'monospace', moods: ['tech', 'retro', 'futuristic', 'quirky'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'DM Mono', category: 'monospace', moods: ['tech', 'modern', 'minimal'], weights: [300, 400, 500], pairsAs: ['heading', 'body'] },
+  { family: 'Roboto Mono', category: 'monospace', moods: ['tech', 'modern', 'corporate'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Inconsolata', category: 'monospace', moods: ['tech', 'modern', 'minimal'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Ubuntu Mono', category: 'monospace', moods: ['tech', 'friendly', 'modern'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Courier Prime', category: 'monospace', moods: ['retro', 'newsprint', 'classic', 'tech'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Overpass Mono', category: 'monospace', moods: ['tech', 'modern', 'industrial'], weights: [300, 400, 500, 700], pairsAs: ['heading', 'body'] },
+
+  { family: 'Philosopher', category: 'sans-serif', moods: ['elegant', 'classic', 'refined', 'editorial'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Prata', category: 'serif', moods: ['elegant', 'classic', 'feminine', 'refined'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Libre Franklin', category: 'sans-serif', moods: ['modern', 'editorial', 'newsprint', 'corporate'], weights: [300, 400, 600, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Bodoni Moda', category: 'serif', moods: ['editorial', 'elegant', 'luxury', 'feminine'], weights: [400, 500, 700, 900], pairsAs: ['heading', 'body'] },
+  { family: 'Fjalla One', category: 'sans-serif', moods: ['bold', 'industrial', 'editorial', 'sharp'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Yanone Kaffeesatz', category: 'sans-serif', moods: ['modern', 'minimal', 'industrial', 'sharp'], weights: [300, 400, 500, 700], pairsAs: ['heading'] },
+  { family: 'Amaranth', category: 'sans-serif', moods: ['modern', 'friendly', 'warm', 'organic'], weights: [400, 700], pairsAs: ['heading', 'body'] },
+  { family: 'Kelly Slab', category: 'display', moods: ['retro', 'rustic', 'warm', 'industrial'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Cherry Bomb One', category: 'display', moods: ['playful', 'bold', 'quirky', 'feminine'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Climate Crisis', category: 'display', moods: ['bold', 'rebellious', 'brutalist', 'sharp'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Rubik Mono One', category: 'sans-serif', moods: ['bold', 'industrial', 'retro', 'brutalist'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Shrikhand', category: 'display', moods: ['playful', 'bold', 'warm', 'retro'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Caesar Dressing', category: 'display', moods: ['medieval', 'rustic', 'magical', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Jolly Lodger', category: 'display', moods: ['medieval', 'rustic', 'gothic', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Berkshire Swash', category: 'handwriting', moods: ['retro', 'elegant', 'feminine', 'warm'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Leckerli One', category: 'handwriting', moods: ['playful', 'handwritten', 'warm', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Courgette', category: 'handwriting', moods: ['handwritten', 'friendly', 'warm', 'feminine'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Covered By Your Grace', category: 'handwriting', moods: ['handwritten', 'friendly', 'feminine', 'playful'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Gochi Hand', category: 'handwriting', moods: ['handwritten', 'playful', 'quirky'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Lilita One', category: 'display', moods: ['playful', 'bold', 'friendly', 'soft'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Passion One', category: 'display', moods: ['bold', 'industrial', 'sharp', 'editorial'], weights: [400, 700, 900], pairsAs: ['heading'] },
+  { family: 'Racing Sans One', category: 'display', moods: ['bold', 'industrial', 'retro', 'masculine'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Megrim', category: 'display', moods: ['art-deco', 'minimal', 'geometric', 'futuristic'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Bruno Ace', category: 'display', moods: ['futuristic', 'sci-fi', 'sharp', 'tech'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Unica One', category: 'display', moods: ['futuristic', 'minimal', 'sharp', 'geometric'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Aldrich', category: 'sans-serif', moods: ['futuristic', 'tech', 'sci-fi', 'sharp'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Electrolize', category: 'sans-serif', moods: ['futuristic', 'tech', 'sci-fi', 'minimal', 'cold'], weights: [400], pairsAs: ['heading', 'body'] },
+  { family: 'Krona One', category: 'sans-serif', moods: ['art-deco', 'retro', 'bold', 'industrial'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Six Caps', category: 'sans-serif', moods: ['editorial', 'bold', 'industrial', 'sharp'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Allerta Stencil', category: 'sans-serif', moods: ['industrial', 'brutalist', 'bold', 'masculine'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Stardos Stencil', category: 'display', moods: ['industrial', 'brutalist', 'bold', 'masculine'], weights: [400, 700], pairsAs: ['heading'] },
+  { family: 'Contrail One', category: 'display', moods: ['futuristic', 'tech', 'sharp'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Wire One', category: 'sans-serif', moods: ['minimal', 'futuristic', 'sharp', 'geometric'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Forum', category: 'serif', moods: ['classic', 'medieval', 'elegant', 'luxury'], weights: [400], pairsAs: ['heading'] },
+  { family: 'Della Respira', category: 'serif', moods: ['classic', 'elegant', 'art-deco', 'refined'], weights: [400], pairsAs: ['heading'] }
+];
+
+export function buildGoogleFontsHref(items: { family: string; weight: number }[]): string {
+  if (!items || items.length === 0) return '';
+
+  const byFamily = new Map<string, Set<number>>();
+  for (const { family, weight } of items) {
+    if (!byFamily.has(family)) byFamily.set(family, new Set());
+    byFamily.get(family)!.add(weight);
+  }
+
+  const families: string[] = [];
+  for (const [family, weightSet] of byFamily) {
+    const weights = Array.from(weightSet).sort((a, b) => a - b);
+    const encodedFamily = family.replace(/ /g, '+');
+    families.push(`family=${encodedFamily}:wght@${weights.join(';')}`);
+  }
+
+  return `https://fonts.googleapis.com/css2?${families.join('&')}&display=swap`;
+}
