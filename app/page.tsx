@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -74,12 +75,14 @@ export default function Home() {
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-6 py-10 sm:py-16">
       <header className="flex items-center justify-between gap-4">
-        <div className="flex items-center gap-2">
-          <div className="grid h-8 w-8 place-items-center rounded-md bg-foreground text-background font-semibold">
-            F
-          </div>
-          <span className="font-semibold tracking-tight">Fontomatica</span>
-        </div>
+        <Image
+          src="/logo.png"
+          alt="Fontomatica"
+          width={625}
+          height={625}
+          priority
+          className="h-12 w-auto"
+        />
         <div className="flex items-center gap-2">
           <a
             href="https://github.com/fontomatica/fontomatica"
